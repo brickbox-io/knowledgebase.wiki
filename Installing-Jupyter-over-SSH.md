@@ -7,6 +7,7 @@ Like all things Python, there are countless ways to do this. We opted to go for 
 -------------------
 
 First, we want to start an instance
+
 ![Start a brickbox Instance](https://github.com/brickbox-io/knowledgebase/blob/main/images/jupyter_over_ssh/add_brick.png?raw=true)
 
 Next, we want to connect to the instance using our unique SSH address and port.
